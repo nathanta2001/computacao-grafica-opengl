@@ -1,0 +1,13 @@
+# Arquivos de compilação e binários
+obj/
+bin/
+*.o
+*.exe
+*.dll
+
+# Arquivos do Code::Blocks específicos do usuário
+*.layout
+*.depend
+
+# Arquivos de log e outros
+*.log
